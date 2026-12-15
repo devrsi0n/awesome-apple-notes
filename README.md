@@ -21,6 +21,7 @@ Your contributions are always welcome!
 
 ## Extension
 
+- [Improvements for Apple Notes](https://jonahmschreiner.github.io/improvements-for-apple-notes/) - Restore your last session, remember scroll positions, and hide the inactive cursor in the web version. ![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://github.com/jonahmschreiner/Improvements-For-Apple-Notes)
 - [ProNotes](https://www.pronotes.app) - ProNotes is an Apple Notes extension that makes your favourite note-taking app even more enjoyable to use. ![Freeware][Freeware Icon] `macOS`
 - [NotesCmdr](https://smallest.app/notescmdr/) - Supercharge Apple Notes with Slash Commands, Templates and Markdown. `macOS`
 - [Raycast/apple-notes](https://www.raycast.com/raycast/apple-notes) - Search for and create Apple Notes directly within Raycast. `macOS` ![Freeware][Freeware Icon]
