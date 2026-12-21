@@ -146,8 +146,25 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-[13px] text-muted sm:flex-row sm:justify-between sm:px-6">
-          <p>MIT License</p>
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
+          <div className="flex items-center gap-4">
+            <p>MIT License</p>
+            <a
+              href="https://layerwise.app"
+              target="_blank"
+              rel="noopener"
+              className="opacity-90 transition hover:opacity-100"
+            >
+              <img
+                src="https://layerwise.app/powered-by.png"
+                alt="Powered by Layerwise"
+                width={174}
+                height={28}
+                loading="lazy"
+                className="h-7 w-auto"
+              />
+            </a>
+          </div>
           <p>Not affiliated with Apple Inc.</p>
         </div>
       </footer>
