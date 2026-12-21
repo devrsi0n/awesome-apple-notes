@@ -40,10 +40,17 @@ Your contributions are always welcome!
 ## Shiny features
 
 - [Link to a note](https://support.apple.com/en-us/118442#:~:text=Link%20to%20a%20note), In iOS 17/macOS 14 and later, you can link to other notes within a note
+- [Link to a section](https://support.apple.com/guide/iphone/add-links-iph908d1558b/ios#:~:text=Link%20to%20a%20note%20or%20section%20of%20a%20note) - In iOS 27 and later, link to a specific section of a note; tapping the link jumps straight to it
 - [Scan documents](https://support.apple.com/en-us/108963#:~:text=Scan%20a%20document%20in%20Notes)
 - [Sign a document](https://support.apple.com/en-us/108963#:~:text=Sign%20a%20document%20in%20Notes)
 - [Scan text into a note / OCR](https://support.apple.com/guide/iphone/scan-text-and-documents-iph653f28965/ios)
 - [Collaboration](https://support.apple.com/guide/iphone/share-and-collaborate-iphe4d04f674/ios)
+- [Math Notes](https://support.apple.com/guide/notes/solve-math-apda85974595/mac) - Type an expression followed by an equals sign and Notes solves it, with variables and graphs. iOS 18/macOS 15 and later
+- [Record and transcribe audio](https://support.apple.com/guide/notes/record-and-transcribe-audio-apdb5106e334/mac) - Record audio in a note and get a live transcript; recorded phone calls are transcribed into Notes too. iOS 18/macOS 15 and later
+- [Collapsible sections](https://support.apple.com/guide/iphone/create-and-format-notes-iph1ac0b3a2/ios#:~:text=Organize%20a%20note%20with%20sections%20and%20headings) - Collapse and expand headings to outline long notes. iOS 18/macOS 15 and later
+- [Divider lines](https://support.apple.com/guide/iphone/create-and-format-notes-iph1ac0b3a2/ios#:~:text=Add%20a%20divider%20line) - Insert Divider Line from the edit menu to split a note into parts. iOS 27 and later
+- [Markdown](https://support.apple.com/guide/notes/import-export-and-print-notes-not201900c07/mac) - Import and export Markdown files (iOS 26 and later), paste Markdown as rich text and Copy as Markdown (iOS 27 and later)
+- [Notes on Apple Watch](https://support.apple.com/guide/watch/notes-apdc6fb0a03f/watchos) - Create, view and pin notes from your wrist. watchOS 26 and later
 
 [OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software"
 [Freeware Icon]: https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware"
