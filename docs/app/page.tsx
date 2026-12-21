@@ -147,13 +147,7 @@ export default function Home() {
 
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-[13px] text-muted sm:flex-row sm:justify-between sm:px-6">
-          <p>
-            Generated from{" "}
-            <a href={`${REPO_URL}/blob/main/README.md`} className="text-ink underline-offset-4 hover:underline">
-              README.md
-            </a>{" "}
-            · MIT License
-          </p>
+          <p>MIT License</p>
           <p>Not affiliated with Apple Inc.</p>
         </div>
       </footer>
