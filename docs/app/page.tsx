@@ -146,9 +146,24 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-[13px] text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <div className="flex items-center gap-4">
-            <p>MIT License</p>
+        <div className="mx-auto max-w-6xl px-4 py-8 text-[13px] text-muted sm:px-6">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-2">
+              <p>MIT License</p>
+              <span aria-hidden>·</span>
+              <a
+                href={REPO_URL}
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-1.5 transition hover:text-ink"
+              >
+                <GitHub className="size-3.5" />
+                GitHub
+              </a>
+            </div>
+            <p>Not affiliated with Apple Inc.</p>
+          </div>
+          <div className="mt-8 flex justify-center">
             <a
               href="https://layerwise.app"
               target="_blank"
@@ -165,7 +180,6 @@ export default function Home() {
               />
             </a>
           </div>
-          <p>Not affiliated with Apple Inc.</p>
         </div>
       </footer>
     </>
