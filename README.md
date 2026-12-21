@@ -25,11 +25,11 @@ Your contributions are always welcome!
 - [ProNotes](https://www.pronotes.app) - ProNotes is an Apple Notes extension that makes your favourite note-taking app even more enjoyable to use. ![Freeware][Freeware Icon] `macOS`
 - [NotesCmdr](https://smallest.app/notescmdr/) - Supercharge Apple Notes with Slash Commands, Templates and Markdown. `macOS`
 - [Raycast/apple-notes](https://www.raycast.com/raycast/apple-notes) - Search for and create Apple Notes directly within Raycast. `macOS` ![Freeware][Freeware Icon]
-- [alto.computer](https://apps.apple.com/us/app/alto-computer/id6480425094?mt=12) - Quickly copy links to an individual apple note or an apple email. `macOS` ![Freeware][Freeware Icon]
+- [Alto](https://alto.so/) - Publish Apple Notes as a website, plus a toolbar for Notes: copy note links, copy as Markdown, templates and backlinks. `macOS` ![Freeware][Freeware Icon]
 
 ## AI
 
-- [NotesOllama](https://smallest.app/notesollama/) - Use Ollama to talk to local LLMs in Apple Notes. `macOS` ![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://github.com/andersrex/notesollama)
+- [NotesOllama](https://github.com/andersrex/notesollama) - Use Ollama to talk to local LLMs in Apple Notes. `macOS` ![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://github.com/andersrex/notesollama)
 
 ## Shortcuts
 
@@ -39,9 +39,9 @@ Your contributions are always welcome!
 
 ## Shiny features
 
-- [Link to a note](https://support.apple.com/en-us/118442#:~:text=to%20your%20notes.-,Link%20to%20a%20note,-In%20iOS%2017), In iOS 17/macOS 14 and later, you can link to other notes within a note
-- [Scan documents](https://support.apple.com/en-us/108963#:~:text=iPhone%20or%20iPad.-,Scan%20a%20document,-Open%20Notes%20and)
-- [Sign a document](https://support.apple.com/en-us/108963#:~:text=your%20Mac.-,Sign%20a%20document,-Open%20Notes%2C%20then)
+- [Link to a note](https://support.apple.com/en-us/118442#:~:text=Link%20to%20a%20note), In iOS 17/macOS 14 and later, you can link to other notes within a note
+- [Scan documents](https://support.apple.com/en-us/108963#:~:text=Scan%20a%20document%20in%20Notes)
+- [Sign a document](https://support.apple.com/en-us/108963#:~:text=Sign%20a%20document%20in%20Notes)
 - [Scan text into a note / OCR](https://support.apple.com/guide/iphone/scan-text-and-documents-iph653f28965/ios)
 - [Collaboration](https://support.apple.com/guide/iphone/share-and-collaborate-iphe4d04f674/ios)
 
