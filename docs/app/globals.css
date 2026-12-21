@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f6f4ee;
+  --surface: #ffffff;
+  --ink: #1d1d1f;
+  --muted: #6e6e73;
+  --line: rgb(29 29 31 / 0.09);
+  --notes: #ffcc00;
+  --notes-soft: #fff3c4;
+  --notes-ink: #8a6100;
+  --marker: rgb(255 204 0 / 0.85);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #121212;
+    --surface: #1c1c1e;
+    --ink: #f5f5f7;
+    --muted: #a1a1a6;
+    --line: rgb(255 255 255 / 0.1);
+    --notes: #ffd60a;
+    --notes-soft: rgb(255 214 10 / 0.12);
+    --notes-ink: #ffd60a;
+    --marker: rgb(255 214 10 / 0.38);
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-notes: var(--notes);
+  --color-notes-soft: var(--notes-soft);
+  --color-notes-ink: var(--notes-ink);
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display:
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+@theme {
+  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+
+  @keyframes float {
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+html {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--marker);
+}
+
+@layer components {
+  /* Lined paper, like a note. */
+  .ruled {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0 39px,
+      var(--line) 39px 40px
+    );
+  }
+
+  /* Highlighter stroke behind text. */
+  .marker {
+    background-image: linear-gradient(
+      100deg,
+      transparent 0.2em,
+      var(--marker) 0.25em,
+      var(--marker) calc(100% - 0.2em),
+      transparent calc(100% - 0.15em)
+    );
+    background-size: 100% 0.42em;
+    background-position: 0 88%;
+    background-repeat: no-repeat;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    padding-inline: 0.06em;
+  }
+
+  /* The perforated line under the yellow strip of the Notes icon. */
+  .perforated {
+    background-image: radial-gradient(circle, var(--line) 1.2px, transparent 1.6px);
+    background-size: 8px 4px;
+    background-repeat: repeat-x;
+    background-position: left center;
+    height: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

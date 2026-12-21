@@ -1,55 +1,42 @@
-# Starlight Starter Kit: Tailwind
+# awesomeapplenotes.com
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+The website for this list: a static Next.js app. Its only data source is the
+[README.md](../README.md) at the repo root. Categories (`##` headings), items, descriptions,
+`Freeware`/`Open-Source` badges and `` `macOS` ``/`` `iOS` `` tags are all parsed from it at
+build time by [`lib/readme.ts`](lib/readme.ts). Nothing here repeats that content.
 
-```
-npm create astro@latest -- --template starlight/tailwind
-```
-
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/starlight/tree/main/examples/tailwind)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/starlight/tree/main/examples/tailwind)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fwithastro%2Fstarlight%2Ftree%2Fmain%2Fexamples%2Ftailwind&project-name=my-starlight-docs&repository-name=my-starlight-docs)
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro + Starlight project, you'll see the following folders and files:
-
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   ├── docs/
-│   │   └── config.ts
-│   └── env.d.ts
-├── astro.config.mjs
-├── package.json
-├── tailwind.config.mjs
-└── tsconfig.json
+```bash
+pnpm install
+pnpm dev        # http://localhost:3000, reload to pick up README edits
+pnpm build
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+## Preview images
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+Each card shows a preview of the linked page, saved in `public/previews/<slug>.webp`, plus
+a site icon in `public/icons/<slug>.png`. The slug is the item name in kebab case.
 
-Static assets, like favicons, can be placed in the `public/` directory.
+After adding items to the README, run:
 
-## 🧞 Commands
+```bash
+pnpm previews   # --force to refetch, --only a,b to limit, --prune to drop removed items
+```
 
-All commands are run from the root of the project, from a terminal:
+For each item the script uses, in order:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+1. a screenshot you saved as `public/previews/<slug>.png` or `.jpg`,
+2. the first App Store screenshot, for `apps.apple.com` links,
+3. the page's `og:image` / `twitter:image`. A generic image shared by several items, such
+   as iCloud's Shortcuts image, does not count.
 
-## 👀 Want to learn more?
+Icons come from the page's `apple-touch-icon` or `<link rel="icon">`. For GitHub repos, an
+icon or logo image in the repo README comes first.
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+If none of these exists, it names the item. Take a 1200×630 screenshot of the page, save it
+as `public/previews/<slug>.png` and run the script again. Until then the card shows a
+note-style placeholder.
+
+## Deployment
+
+Vercel, root directory `docs`. `vercel.json` sets the framework to Next.js. The build reads
+`../README.md`, so the project keeps "Include files outside the root directory" on.

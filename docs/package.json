@@ -1,22 +1,30 @@
 {
-  "name": "docs",
+  "name": "awesome-apple-notes-web",
+  "private": true,
   "type": "module",
-  "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "astro check && astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "previews": "node scripts/previews.ts"
   },
+  "packageManager": "pnpm@10.15.0",
   "dependencies": {
-    "@astrojs/starlight": "^0.22.1",
-    "@astrojs/starlight-tailwind": "^2.0.2",
-    "@astrojs/tailwind": "^5.1.0",
-    "astro": "^4.3.5",
-    "sharp": "^0.32.5",
-    "tailwindcss": "^3.4.1",
-    "@astrojs/check": "^0.5.10",
-    "typescript": "^5.4.5"
+    "mdast-util-from-markdown": "^2.1.0",
+    "mdast-util-to-string": "^4.0.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4.3.5",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
   }
 }
