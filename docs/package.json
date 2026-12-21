@@ -18,6 +18,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@fontsource/inter": "^5.3.2",
     "@tailwindcss/turbopack": "^4.3.5",
     "@types/mdast": "^4.0.4",
     "@types/node": "^24.19.5",
